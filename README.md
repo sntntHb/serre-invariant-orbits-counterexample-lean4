@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4722](https://img.shields.io/badge/unsolved--science-PR%20%234722-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4722)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990814.svg)](https://doi.org/10.5281/zenodo.24990814)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization disproving **Question 5.16** (`\label{quest:uniqueSi}`, Section 5.2, lines 1757–1759 of `source/main.tex`) from Laura Pertusi and Paolo Stellari, *Categorical Torelli theorems: results and open problems* (`arXiv:2201.03899v2`; *Rend. Circ. Mat. Palermo (2)*, 2023).
 
