@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Question 5.16 in Pertusi & Stellari (arXiv:2201.03899v2)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization disproving Question 5.16 (\\label{quest:uniqueSi}, Section 5.2, lines 1757–1759 of source/main.tex) from Laura Pertusi and Paolo Stellari, Categorical Torelli theorems: results and open problems (arXiv:2201.03899v2; Rend. Circ. Mat. Palermo (2), 2023).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2201.03899",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
