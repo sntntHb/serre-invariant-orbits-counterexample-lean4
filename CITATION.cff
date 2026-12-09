@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Question 5.16 in Pertusi & Stellari (arXiv:2201.03899v2)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/serre-invariant-orbits-counterexample-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
